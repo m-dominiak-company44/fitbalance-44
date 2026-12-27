@@ -1,0 +1,232 @@
+{
+    "home": "Strona główna",
+    "privacy-policy": "Polityka prywatności",
+    "terms-of-use": "Regulamin",
+    "summary-title": "W skrócie",
+    "product": {
+        "subtitle": "Dziennik kalorii i treningów na Androida. Bez konta, bez reklam, z danymi na Twoim telefonie.",
+        "coming-soon": "Wkrótce w Google Play",
+        "features": {
+            "diary": {
+                "title": "Dziennik kalorii",
+                "description": "Posiłki z wbudowanej bazy produktów albo z własnych, z kaloriami, białkiem, tłuszczem i węglowodanami."
+            },
+            "training": {
+                "title": "Treningi",
+                "description": "Plany na dni tygodnia, zapis serii i obciążeń oraz licznik przerwy."
+            },
+            "progress": {
+                "title": "Postępy",
+                "description": "Wykresy wagi, kalorii i wyników w ćwiczeniach."
+            },
+            "privacy": {
+                "title": "Prywatność",
+                "description": "Aplikacja nie ma uprawnienia do internetu, a my nie mamy dostępu do Twoich danych."
+            }
+        },
+        "disclaimer": "FitBalance44 nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia ani zapobiegania chorobom. W sprawach zdrowia skonsultuj się z lekarzem lub dietetykiem."
+    },
+    "privacy": {
+        "title": "Polityka prywatności",
+        "subtitle": "Aplikacja FitBalance44",
+        "updated": "Ostatnia aktualizacja: 27 grudnia 2026 r.",
+        "summary": [
+            "Dane, które wpisujesz, są zapisane w pamięci Twojego telefonu. Nie wysyłamy ich na żaden serwer i nie mamy do nich dostępu.",
+            "Aplikacja nie wymaga konta, nie wyświetla reklam i nie zawiera narzędzi analitycznych ani śledzących.",
+            "Jeśli masz włączoną kopię zapasową Androida, system zapisuje kopię danych na Twoim koncie Google.",
+            "Wszystkie dane usuniesz w aplikacji: Ustawienia → Usuń wszystkie dane."
+        ],
+        "sections": [
+            {
+                "title": "Kto odpowiada za aplikację",
+                "paragraphs": [
+                    "Aplikację FitBalance44 tworzy i udostępnia Company44 („my”). Kontakt we wszystkich sprawach dotyczących prywatności: m.dominiak.company44@gmail.com."
+                ]
+            },
+            {
+                "title": "Jakie dane zapisuje aplikacja",
+                "paragraphs": ["Aplikacja zapisuje tylko to, co wpiszesz, oraz wyniki obliczeń na tej podstawie:"],
+                "items": [
+                    "profil: imię (może być dowolna nazwa), płeć, rok urodzenia, wzrost, poziom aktywności, cel i dzienne cele kalorii oraz makroskładników,",
+                    "pomiary wagi z datami,",
+                    "dziennik posiłków: produkty, ilości i wartości odżywcze,",
+                    "własne produkty i gotowe posiłki,",
+                    "plany treningowe, własne ćwiczenia oraz wykonane treningi z seriami, powtórzeniami, czasem i obciążeniem,",
+                    "ustawienia aplikacji, na przykład motyw i język."
+                ]
+            },
+            {
+                "title": "Dane o zdrowiu",
+                "paragraphs": [
+                    "Waga, wzrost, dziennik posiłków i treningi mogą mówić coś o Twoim zdrowiu. Aplikacja używa ich wyłącznie na telefonie, aby policzyć zapotrzebowanie na kalorie i pokazać dziennik, historię oraz wykresy postępów. Nie wykorzystujemy ich do reklam, profilowania ani badań i nikomu ich nie udostępniamy.",
+                    "Aplikacja nie pobiera danych z Health Connect, czujników, lokalizacji, kontaktów, aparatu ani innych aplikacji."
+                ]
+            },
+            {
+                "title": "Kiedy coś opuszcza telefon",
+                "paragraphs": ["Aplikacja nie ma uprawnienia do internetu. Poza nią działają jednak usługi systemu i Google:"],
+                "items": [
+                    "Kopia zapasowa Androida. Jeśli jest włączona w ustawieniach telefonu, system zapisuje bazę danych i ustawienia aplikacji na Twoim koncie Google i przywraca je po ponownej instalacji lub na nowym telefonie. Podobnie działa przenoszenie danych między telefonami. Nie mamy dostępu do tych kopii. Wyłączysz je w ustawieniach systemu.",
+                    "Czcionka. Aplikacja prosi Usługi Google Play o czcionkę Lato, a one mogą ją pobrać z serwerów Google. Przekazywana jest tylko nazwa czcionki, bez danych z aplikacji.",
+                    "Linki. Źródła obliczeń, regulamin i ta polityka otwierają się w przeglądarce. Odwiedzane strony mają własne zasady prywatności.",
+                    "Google Play. Google może zbierać dane o instalacjach, awariach i działaniu aplikacji, zależnie od ustawień Twojego telefonu. Widzimy je w postaci statystyk i raportów o błędach, bez zawartości dziennika i treningów.",
+                    "Ta strona internetowa działa w usłudze GitHub Pages, która może zapisywać adresy IP odwiedzających ze względów bezpieczeństwa. Wybrany język i motyw strony zapamiętuje Twoja przeglądarka."
+                ]
+            },
+            {
+                "title": "Udostępnianie danych",
+                "paragraphs": [
+                    "Nie sprzedajemy danych i nie udostępniamy ich nikomu. Danych wpisanych w aplikacji po prostu nie otrzymujemy.",
+                    "Na usługi Google, w tym kopię zapasową i sklep Google Play, obowiązuje polityka prywatności Google: https://policies.google.com/privacy."
+                ]
+            },
+            {
+                "title": "Jak długo dane są przechowywane i jak je usunąć",
+                "paragraphs": ["Dane pozostają na telefonie, dopóki ich nie usuniesz. Możesz:"],
+                "items": [
+                    "usunąć pojedyncze wpisy dziennika, gotowe posiłki, plany i treningi. Usunięte własne produkty i ćwiczenia znikają z list, ale pozostają w bazie na telefonie, aby historia była kompletna,",
+                    "usunąć dane wszystkich profili: Ustawienia → Usuń wszystkie dane,",
+                    "odinstalować aplikację lub wyczyścić jej dane w ustawieniach Androida,",
+                    "usunąć kopię zapasową w ustawieniach konta Google lub na Dysku Google, w sekcji kopii zapasowych."
+                ]
+            },
+            {
+                "title": "Bezpieczeństwo",
+                "paragraphs": [
+                    "Dane są w prywatnym obszarze pamięci aplikacji, do którego Android nie dopuszcza innych aplikacji. Profile w aplikacji nie mają haseł: kto odblokuje Twój telefon, może zobaczyć wszystkie profile. Chroń telefon blokadą ekranu."
+                ]
+            },
+            {
+                "title": "Gdy do nas napiszesz",
+                "paragraphs": [
+                    "Jeśli wyślesz do nas wiadomość, Company44 będzie administratorem Twojego adresu e-mail i danych podanych w wiadomości. Używamy ich, aby odpowiedzieć i rozpatrzyć zgłoszenie (prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO). Przechowujemy je tak długo, jak wymaga tego sprawa i ewentualne roszczenia. Pocztę obsługuje Google (Gmail), dlatego dane mogą być przetwarzane także poza Europejskim Obszarem Gospodarczym, na zasadach opisanych przez Google.",
+                    "Nie przesyłaj nam informacji o swoim zdrowiu, jeśli nie są potrzebne do wyjaśnienia problemu."
+                ]
+            },
+            {
+                "title": "Twoje prawa",
+                "paragraphs": [
+                    "Dane w aplikacji przeglądasz, poprawiasz i usuwasz samodzielnie. Nie mamy do nich dostępu, więc nie możemy ich odczytać, usunąć ani odtworzyć na prośbę.",
+                    "W odniesieniu do korespondencji z nami masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania oraz sprzeciwu. Napisz na podany wyżej adres. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (uodo.gov.pl) lub do organu nadzorczego w swoim kraju."
+                ]
+            },
+            {
+                "title": "Dzieci",
+                "paragraphs": ["Aplikacja jest przeznaczona dla osób, które mają co najmniej 16 lat. Nie jest skierowana do dzieci."]
+            },
+            {
+                "title": "Zmiany polityki",
+                "paragraphs": [
+                    "Jeśli zmieni się sposób działania aplikacji lub przepisy, zaktualizujemy ten dokument i datę na górze strony. O istotnych zmianach, na przykład o nowej funkcji przesyłającej dane, poinformujemy w aplikacji przed ich zastosowaniem."
+                ]
+            }
+        ]
+    },
+    "terms": {
+        "title": "Regulamin",
+        "subtitle": "Aplikacja FitBalance44",
+        "updated": "Obowiązuje od 27 grudnia 2026 r.",
+        "summary": [
+            "Aplikacja jest bezpłatna i służy do prowadzenia dziennika kalorii i treningów.",
+            "Nie jest wyrobem medycznym, a jej wyliczenia to szacunki, nie porada medyczna.",
+            "Dane są tylko na Twoim telefonie, więc to Ty dbasz o ich kopię.",
+            "Możesz przestać korzystać z aplikacji w dowolnej chwili."
+        ],
+        "sections": [
+            {
+                "title": "Postanowienia ogólne",
+                "paragraphs": [
+                    "Regulamin określa zasady korzystania z aplikacji mobilnej FitBalance44 („Aplikacja”), którą udostępnia Company44 („Dostawca”). Kontakt: m.dominiak.company44@gmail.com.",
+                    "Umowa o korzystanie z Aplikacji zostaje zawarta, gdy zaakceptujesz Regulamin podczas tworzenia profilu, i trwa przez czas nieoznaczony. Regulamin jest dostępny bezpłatnie na tej stronie; możesz go zapisać lub wydrukować."
+                ]
+            },
+            {
+                "title": "Co robi Aplikacja",
+                "paragraphs": ["Aplikacja umożliwia:"],
+                "items": [
+                    "prowadzenie dziennika posiłków oraz własnej bazy produktów i gotowych posiłków,",
+                    "obliczanie orientacyjnego zapotrzebowania na kalorie i makroskładniki,",
+                    "układanie planów treningowych i zapisywanie treningów,",
+                    "zapisywanie wagi i przeglądanie wykresów postępów."
+                ]
+            },
+            {
+                "title": "Wymagania i koszty",
+                "paragraphs": [
+                    "Potrzebujesz urządzenia z Androidem 8.0 lub nowszym. Internet jest potrzebny do pobrania i aktualizacji Aplikacji oraz do otwierania linków. Z Aplikacji mogą korzystać osoby, które mają co najmniej 16 lat; osoby niepełnoletnie za zgodą rodzica lub opiekuna, jeśli wymagają tego przepisy.",
+                    "Aplikacja jest bezpłatna, nie zawiera reklam ani zakupów. Koszty transmisji danych zależą od Twojego operatora."
+                ]
+            },
+            {
+                "title": "Zdrowie i bezpieczeństwo",
+                "paragraphs": [
+                    "Aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia ani zapobiegania jakimkolwiek chorobom. Nie zastępuje porady lekarza, dietetyka ani trenera.",
+                    "Cele kalorii i makroskładników są szacunkami dla zdrowych osób dorosłych. Wartości we wbudowanej bazie produktów są typowe i przybliżone; dla konkretnego produktu obowiązuje etykieta. Aplikacja nie ostrzega przed alergenami."
+                ],
+                "items": [
+                    "Przed zmianą diety lub rozpoczęciem treningów skonsultuj się ze specjalistą, zwłaszcza w ciąży, w okresie karmienia piersią, przy chorobach, przyjmowaniu leków, zaburzeniach odżywiania oraz jeśli nie masz ukończonych 18 lat.",
+                    "Przerwij ćwiczenia, jeśli poczujesz ból, zawroty głowy lub duszność, i w razie potrzeby wezwij pomoc medyczną.",
+                    "Dobieraj ćwiczenia i obciążenia do swoich możliwości."
+                ]
+            },
+            {
+                "title": "Twoje dane i kopie zapasowe",
+                "paragraphs": [
+                    "Dane są zapisane na Twoim urządzeniu. Usunięcie danych, odinstalowanie Aplikacji albo utrata telefonu może oznaczać ich bezpowrotną utratę, chyba że masz kopię zapasową Androida. Dostawca nie ma dostępu do danych i nie może ich odtworzyć.",
+                    "Zasady dotyczące danych opisuje Polityka prywatności, dostępna na tej stronie i w Aplikacji."
+                ]
+            },
+            {
+                "title": "Zasady korzystania",
+                "paragraphs": [
+                    "Korzystaj z Aplikacji zgodnie z prawem i Regulaminem. Nie wprowadzaj do niej treści bezprawnych. Zapisując dane innych osób, upewnij się, że się na to zgadzają."
+                ]
+            },
+            {
+                "title": "Prawa autorskie",
+                "paragraphs": [
+                    "Prawa do Aplikacji należą do Dostawcy, z wyjątkiem elementów innych twórców, na przykład bibliotek i ikon, które są udostępniane na ich własnych licencjach. Otrzymujesz bezpłatną, niewyłączną i nieprzenoszalną licencję na korzystanie z Aplikacji na swoich urządzeniach do własnych, niekomercyjnych celów. Regulamin nie ogranicza uprawnień, które dają Ci przepisy. Dane, które wpisujesz, należą do Ciebie."
+                ]
+            },
+            {
+                "title": "Odpowiedzialność",
+                "paragraphs": [
+                    "Dokładamy starań, aby Aplikacja działała poprawnie, ale nie gwarantujemy, że będzie wolna od błędów ani że pozwoli osiągnąć określone wyniki, na przykład wagę lub formę.",
+                    "W zakresie dozwolonym przez prawo Dostawca nie odpowiada za skutki korzystania z Aplikacji niezgodnie z Regulaminem ani za decyzje dotyczące diety i treningu podjęte wyłącznie na podstawie jej wyliczeń. Regulamin nie wyłącza ani nie ogranicza odpowiedzialności, której wyłączyć nie można, ani praw konsumenta wynikających z przepisów, w tym dotyczących zgodności usługi cyfrowej z umową."
+                ]
+            },
+            {
+                "title": "Reklamacje",
+                "paragraphs": [
+                    "Reklamację wyślij na adres m.dominiak.company44@gmail.com. Opisz problem i podaj wersję Aplikacji (jest w menu) oraz model telefonu. Odpowiemy w ciągu 14 dni od otrzymania zgłoszenia, na adres, z którego je wysłano.",
+                    "Konsument może też skorzystać z pozasądowych sposobów rozpatrywania sporów, na przykład z pomocy miejskiego lub powiatowego rzecznika konsumentów albo Inspekcji Handlowej. Informacje: uokik.gov.pl."
+                ]
+            },
+            {
+                "title": "Zakończenie korzystania",
+                "paragraphs": [
+                    "Możesz zakończyć umowę w dowolnej chwili, bez podawania przyczyny: usuń dane i odinstaluj Aplikację. Dostawca może zakończyć rozwijanie lub udostępnianie Aplikacji; zainstalowana wersja i zapisane w niej dane pozostaną na Twoim urządzeniu."
+                ]
+            },
+            {
+                "title": "Zmiany Regulaminu",
+                "paragraphs": [
+                    "Dostawca może zmienić Regulamin z ważnych powodów: przy zmianie przepisów, funkcji Aplikacji lub danych kontaktowych. Nowa wersja pojawi się na tej stronie z datą obowiązywania, a o istotnych zmianach poinformujemy w Aplikacji co najmniej 14 dni wcześniej. Jeśli ich nie akceptujesz, możesz przestać korzystać z Aplikacji."
+                ]
+            },
+            {
+                "title": "Prawo właściwe",
+                "paragraphs": [
+                    "Regulamin podlega prawu polskiemu. Jeśli jesteś konsumentem, nie pozbawia Cię to ochrony, którą dają bezwzględnie obowiązujące przepisy kraju Twojego zamieszkania. Spory rozstrzyga sąd właściwy według ogólnych przepisów."
+                ]
+            }
+        ]
+    },
+    "footer": {
+        "copyright": "© {{year}} Company44 · FitBalance44"
+    },
+    "notfound": {
+        "title": "Strona nie znaleziona",
+        "description": "Strona, której szukasz, nie istnieje lub została przeniesiona."
+    }
+}

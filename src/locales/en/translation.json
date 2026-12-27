@@ -1,0 +1,232 @@
+{
+    "home": "Home",
+    "privacy-policy": "Privacy Policy",
+    "terms-of-use": "Terms of Use",
+    "summary-title": "In short",
+    "product": {
+        "subtitle": "Calorie diary and workout log for Android. No account, no ads, and your data stays on your phone.",
+        "coming-soon": "Coming soon to Google Play",
+        "features": {
+            "diary": {
+                "title": "Calorie diary",
+                "description": "Meals made of built-in or your own products, with calories, protein, fat and carbohydrates."
+            },
+            "training": {
+                "title": "Workouts",
+                "description": "Plans for the days of the week, a log of sets and weights, and a rest timer."
+            },
+            "progress": {
+                "title": "Progress",
+                "description": "Charts of your body weight, calories and exercise results."
+            },
+            "privacy": {
+                "title": "Privacy",
+                "description": "The app has no internet permission, and we have no access to your data."
+            }
+        },
+        "disclaimer": "FitBalance44 is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Consult a healthcare professional for medical advice, diagnosis, or treatment."
+    },
+    "privacy": {
+        "title": "Privacy Policy",
+        "subtitle": "The FitBalance44 app",
+        "updated": "Last updated: 27 December 2026",
+        "summary": [
+            "The data you enter is stored on your phone. We do not send it to any server and we have no access to it.",
+            "The app needs no account, shows no ads and contains no analytics or tracking tools.",
+            "If Android backup is turned on, the system keeps a copy of the data in your Google Account.",
+            "You can delete all data in the app: Settings → Delete all data."
+        ],
+        "sections": [
+            {
+                "title": "Who is responsible for the app",
+                "paragraphs": [
+                    "FitBalance44 is developed and provided by Company44 (“we”). Contact for all privacy matters: m.dominiak.company44@gmail.com."
+                ]
+            },
+            {
+                "title": "What data the app stores",
+                "paragraphs": ["The app stores only what you enter and the results calculated from it:"],
+                "items": [
+                    "profile: name (it can be any name), sex, year of birth, height, activity level, goal, and daily calorie and macronutrient targets,",
+                    "body weight measurements with dates,",
+                    "meal diary: products, amounts and nutritional values,",
+                    "your own products and saved meals,",
+                    "workout plans, your own exercises, and completed workouts with sets, repetitions, time and weight,",
+                    "app settings, such as the theme and language."
+                ]
+            },
+            {
+                "title": "Health data",
+                "paragraphs": [
+                    "Your weight, height, meal diary and workouts may reveal something about your health. The app uses them only on your phone, to estimate how many calories you need and to show your diary, history and progress charts. We do not use them for advertising, profiling or research, and we do not share them with anyone.",
+                    "The app does not read data from Health Connect, sensors, location, contacts, the camera or other apps."
+                ]
+            },
+            {
+                "title": "When something leaves your phone",
+                "paragraphs": ["The app has no internet permission. System and Google services work outside of it, though:"],
+                "items": [
+                    "Android backup. If it is turned on in the phone settings, the system saves the app’s database and settings to your Google Account and restores them after reinstalling the app or on a new phone. Transferring data between phones works in a similar way. We have no access to these copies. You can turn them off in the system settings.",
+                    "Font. The app asks Google Play services for the Lato font, and they may download it from Google’s servers. Only the name of the font is passed on, with no data from the app.",
+                    "Links. Calculation sources, the terms of use and this policy open in your browser. The sites you visit have their own privacy rules.",
+                    "Google Play. Google may collect data about installs, crashes and app performance, depending on your phone’s settings. We see it as statistics and error reports, without the contents of your diary or workouts.",
+                    "This website runs on GitHub Pages, which may log visitors’ IP addresses for security purposes. Your browser remembers the language and theme you choose here."
+                ]
+            },
+            {
+                "title": "Sharing data",
+                "paragraphs": [
+                    "We do not sell data or share it with anyone. We simply never receive the data you enter in the app.",
+                    "Google services, including backup and the Google Play store, are covered by the Google Privacy Policy: https://policies.google.com/privacy."
+                ]
+            },
+            {
+                "title": "How long data is kept and how to delete it",
+                "paragraphs": ["The data stays on your phone until you delete it. You can:"],
+                "items": [
+                    "delete individual diary entries, saved meals, plans and workouts. Your own products and exercises disappear from the lists when deleted, but remain in the database on your phone so that your history stays complete,",
+                    "delete the data of all profiles: Settings → Delete all data,",
+                    "uninstall the app or clear its data in the Android settings,",
+                    "delete the backup in your Google Account settings or in the backups section of Google Drive."
+                ]
+            },
+            {
+                "title": "Security",
+                "paragraphs": [
+                    "The data is kept in the app’s private storage, which Android does not let other apps access. Profiles in the app have no passwords: anyone who unlocks your phone can see all of them. Protect your phone with a screen lock."
+                ]
+            },
+            {
+                "title": "When you write to us",
+                "paragraphs": [
+                    "If you send us a message, Company44 is the controller of your email address and the data in the message. We use them to reply and handle your request (legitimate interest, Article 6(1)(f) GDPR). We keep them for as long as the matter and any related claims require. Our email is provided by Google (Gmail), so the data may also be processed outside the European Economic Area, on the terms described by Google.",
+                    "Please do not send us information about your health unless it is needed to explain the problem."
+                ]
+            },
+            {
+                "title": "Your rights",
+                "paragraphs": [
+                    "You view, correct and delete the data in the app yourself. We have no access to it, so we cannot read, delete or restore it on request.",
+                    "For correspondence with us, you have the right to access, rectify and erase your data, to restrict its processing and to object to it. Write to the address above. You may also lodge a complaint with the President of the Personal Data Protection Office in Poland (uodo.gov.pl) or with the supervisory authority in your country."
+                ]
+            },
+            {
+                "title": "Children",
+                "paragraphs": ["The app is intended for people aged 16 and over. It is not directed at children."]
+            },
+            {
+                "title": "Changes to this policy",
+                "paragraphs": [
+                    "If the way the app works or the law changes, we will update this document and the date at the top of the page. We will announce significant changes, such as a new feature that transfers data, in the app before they apply."
+                ]
+            }
+        ]
+    },
+    "terms": {
+        "title": "Terms of Use",
+        "subtitle": "The FitBalance44 app",
+        "updated": "Effective from 27 December 2026",
+        "summary": [
+            "The app is free and lets you keep a calorie diary and a workout log.",
+            "It is not a medical device, and its calculations are estimates, not medical advice.",
+            "The data is only on your phone, so backing it up is up to you.",
+            "You can stop using the app at any time."
+        ],
+        "sections": [
+            {
+                "title": "General",
+                "paragraphs": [
+                    "These terms set out the rules for using the FitBalance44 mobile app (the “App”), provided by Company44 (the “Provider”). Contact: m.dominiak.company44@gmail.com.",
+                    "The agreement to use the App is concluded when you accept these terms while creating a profile, and lasts for an indefinite period. The terms are available free of charge on this page; you can save or print them."
+                ]
+            },
+            {
+                "title": "What the App does",
+                "paragraphs": ["The App lets you:"],
+                "items": [
+                    "keep a meal diary and your own database of products and saved meals,",
+                    "estimate how many calories and macronutrients you need,",
+                    "create workout plans and log workouts,",
+                    "record your weight and view progress charts."
+                ]
+            },
+            {
+                "title": "Requirements and costs",
+                "paragraphs": [
+                    "You need a device with Android 8.0 or later. Internet access is needed to download and update the App and to open links. The App may be used by people aged 16 and over; minors need the consent of a parent or guardian where the law requires it.",
+                    "The App is free and contains no ads or purchases. Data transfer costs depend on your mobile operator."
+                ]
+            },
+            {
+                "title": "Health and safety",
+                "paragraphs": [
+                    "The App is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not replace the advice of a doctor, dietitian or trainer.",
+                    "Calorie and macronutrient targets are estimates for healthy adults. Values in the built-in product database are typical and approximate; for a specific product, follow its label. The App does not warn about allergens."
+                ],
+                "items": [
+                    "Consult a professional before changing your diet or starting to train, especially if you are pregnant or breastfeeding, have a medical condition, take medication, have an eating disorder, or are under 18.",
+                    "Stop exercising if you feel pain, dizziness or shortness of breath, and seek medical help if needed.",
+                    "Choose exercises and weights that match your abilities."
+                ]
+            },
+            {
+                "title": "Your data and backups",
+                "paragraphs": [
+                    "The data is stored on your device. Deleting the data, uninstalling the App or losing your phone may mean losing it permanently, unless you have an Android backup. The Provider has no access to the data and cannot restore it.",
+                    "How data is handled is described in the Privacy Policy, available on this site and in the App."
+                ]
+            },
+            {
+                "title": "Rules of use",
+                "paragraphs": [
+                    "Use the App in accordance with the law and these terms. Do not enter unlawful content. If you record data about other people, make sure they agree to it."
+                ]
+            },
+            {
+                "title": "Copyright",
+                "paragraphs": [
+                    "The rights to the App belong to the Provider, except for elements created by others, such as libraries and icons, which are provided under their own licences. You receive a free, non-exclusive and non-transferable licence to use the App on your devices for your own non-commercial purposes. These terms do not limit any rights the law gives you. The data you enter belongs to you."
+                ]
+            },
+            {
+                "title": "Liability",
+                "paragraphs": [
+                    "We do our best to make the App work correctly, but we do not guarantee that it will be free of errors or that it will lead to particular results, such as a certain weight or fitness level.",
+                    "To the extent permitted by law, the Provider is not liable for the consequences of using the App contrary to these terms, or for diet and training decisions based solely on its calculations. These terms do not exclude or limit liability that cannot be excluded, or the statutory rights of consumers, including those concerning the conformity of a digital service with the contract."
+                ]
+            },
+            {
+                "title": "Complaints",
+                "paragraphs": [
+                    "Send complaints to m.dominiak.company44@gmail.com. Describe the problem and give the App version (shown in the menu) and your phone model. We will reply within 14 days of receiving the complaint, to the address it was sent from.",
+                    "Consumers may also use out-of-court dispute resolution, for example the help of a consumer ombudsman or the Trade Inspection in Poland. Information: uokik.gov.pl."
+                ]
+            },
+            {
+                "title": "Ending use",
+                "paragraphs": [
+                    "You can end the agreement at any time without giving a reason: delete your data and uninstall the App. The Provider may stop developing or distributing the App; the installed version and the data saved in it will remain on your device."
+                ]
+            },
+            {
+                "title": "Changes to the terms",
+                "paragraphs": [
+                    "The Provider may change these terms for important reasons: a change in the law, in the App’s features or in the contact details. The new version will appear on this page with its effective date, and we will announce significant changes in the App at least 14 days in advance. If you do not accept them, you can stop using the App."
+                ]
+            },
+            {
+                "title": "Governing law",
+                "paragraphs": [
+                    "These terms are governed by Polish law. If you are a consumer, this does not deprive you of the protection given by the mandatory provisions of the country where you live. Disputes are settled by the court that has jurisdiction under general rules."
+                ]
+            }
+        ]
+    },
+    "footer": {
+        "copyright": "© {{year}} Company44 · FitBalance44"
+    },
+    "notfound": {
+        "title": "Page not found",
+        "description": "The page you are looking for does not exist or has been moved."
+    }
+}
