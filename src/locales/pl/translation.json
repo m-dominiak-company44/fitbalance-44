@@ -68,6 +68,7 @@
                 "items": [
                     "Kopia zapasowa Androida. Jeśli jest włączona w ustawieniach telefonu, system zapisuje bazę danych i ustawienia aplikacji na Twoim koncie Google i przywraca je po ponownej instalacji lub na nowym telefonie. Podobnie działa przenoszenie danych między telefonami. Nie mamy dostępu do tych kopii. Wyłączysz je w ustawieniach systemu.",
                     "Czcionka. Aplikacja prosi Usługi Google Play o czcionkę Lato, a one mogą ją pobrać z serwerów Google. Przekazywana jest tylko nazwa czcionki, bez danych z aplikacji.",
+                    "Eksport planów treningowych. Plany opuszczają aplikację tylko wtedy, gdy zapiszesz je do pliku, skopiujesz lub udostępnisz innej aplikacji. Ty wybierasz, dokąd trafią, i obowiązują tam zasady tego miejsca. Przy imporcie aplikacja odczytuje tylko plik, który wskażesz, albo tekst, który wkleisz.",
                     "Linki. Źródła obliczeń, regulamin i ta polityka otwierają się w przeglądarce. Odwiedzane strony mają własne zasady prywatności.",
                     "Google Play. Google może zbierać dane o instalacjach, awariach i działaniu aplikacji, zależnie od ustawień Twojego telefonu. Widzimy je w postaci statystyk i raportów o błędach, bez zawartości dziennika i treningów.",
                     "Ta strona internetowa działa w usłudze GitHub Pages, która może zapisywać adresy IP odwiedzających ze względów bezpieczeństwa. Wybrany język i motyw strony zapamiętuje Twoja przeglądarka."

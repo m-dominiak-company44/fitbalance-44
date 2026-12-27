@@ -68,6 +68,7 @@
                 "items": [
                     "Android backup. If it is turned on in the phone settings, the system saves the app’s database and settings to your Google Account and restores them after reinstalling the app or on a new phone. Transferring data between phones works in a similar way. We have no access to these copies. You can turn them off in the system settings.",
                     "Font. The app asks Google Play services for the Lato font, and they may download it from Google’s servers. Only the name of the font is passed on, with no data from the app.",
+                    "Exporting workout plans. Plans leave the app only when you save them to a file, copy them or share them with another app. You choose where they go, and the rules of that place apply there. When importing, the app reads only the file you pick or the text you paste.",
                     "Links. Calculation sources, the terms of use and this policy open in your browser. The sites you visit have their own privacy rules.",
                     "Google Play. Google may collect data about installs, crashes and app performance, depending on your phone’s settings. We see it as statistics and error reports, without the contents of your diary or workouts.",
                     "This website runs on GitHub Pages, which may log visitors’ IP addresses for security purposes. Your browser remembers the language and theme you choose here."
